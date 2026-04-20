@@ -1,0 +1,9 @@
+[submodule "emby-utils-client"]
+	path = emby-utils-client
+	url = https://github.com/vromero/emby-utils-client.git
+[submodule "emby-utils-cli"]
+	path = emby-utils-cli
+	url = https://github.com/vromero/emby-utils-cli.git
+[submodule "emby-utils-mcp"]
+	path = emby-utils-mcp
+	url = https://github.com/vromero/emby-utils-mcp.git
